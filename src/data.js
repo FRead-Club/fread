@@ -44,8 +44,8 @@ export const locations = [
   },
   {
     id: 'meei-2',
-    name: 'Mass Eye and Ear',
-    detail: '2nd floor, Pediatric Otolaryngology Clinic',
+    name: 'Mass General Hospital',
+    detail: 'Pediatric Otolaryngology, Mass Eye and Ear, 2nd floor',
     address: '243 Charles Street, Boston, MA 02114',
     url: 'https://www.massgeneralbrigham.org/en/locations/boston-ma/mass-eye-and-ear-pediatric-otolaryngology-clinic-loc0000280553',
     coords: [42.36282, -71.0701],
@@ -54,8 +54,8 @@ export const locations = [
   },
   {
     id: 'meei-10',
-    name: 'Mass Eye and Ear',
-    detail: '10th floor waiting room',
+    name: 'Mass General Hospital',
+    detail: 'Mass Eye and Ear Pediatric Inpatient Unit, 10th floor',
     address: '243 Charles Street, Boston, MA 02114',
     url: 'https://www.massgeneralbrigham.org/en/locations/boston-ma/mass-eye-and-ear-loc0000247014',
     coords: [42.36282, -71.0701],

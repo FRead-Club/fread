@@ -1,0 +1,16 @@
+/* Self-hosted fonts, preloaded from the HTML head so text renders in the right face on first paint. */
+@font-face {
+  font-family: 'Young Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/young-serif-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Lexend Variable';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/lexend-var.woff2') format('woff2-variations');
+}

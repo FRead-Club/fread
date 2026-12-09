@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FRead | Free books for kids, in the places they wait</title>
+    <meta name="description" content="FRead is a student-run 501(c)(3) nonprofit that puts free bookshelves in Massachusetts waiting rooms and community spaces. Kids pick a book and keep it." />
+    <meta name="theme-color" content="#1E5E3A" />
+    <link rel="icon" href="%BASE_URL%favicon.ico" sizes="16x16 32x32" />
+    <link rel="icon" href="%BASE_URL%icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <link rel="canonical" href="https://www.freadinc.org/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FRead" />
+    <meta property="og:url" content="https://www.freadinc.org/" />
+    <meta property="og:title" content="FRead | Free books for kids, in the places they wait" />
+    <meta property="og:description" content="Student-run nonprofit putting free bookshelves in waiting rooms across Massachusetts." />
+    <meta property="og:image" content="https://www.freadinc.org/img/shelf-3.jpg" />
+    <meta property="og:image:width" content="936" />
+    <meta property="og:image:height" content="794" />
+    <meta property="og:image:alt" content="Two young children choosing books from a FRead shelf" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="%BASE_URL%fonts/young-serif-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="%BASE_URL%fonts/lexend-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="%BASE_URL%" aria-label="FRead home">
+        <img src="%BASE_URL%img/fread-mark.png" alt="" width="40" height="40" />
+        <span>FRead</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+          <span class="sr-only">Menu</span><span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-links" data-nav-links>
+          <li><a href="#shelves">Our shelves</a></li>
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#map">Map</a></li>
+          <li><a href="#chapters">Chapters</a></li>
+          <li><a href="#leaders">Leaders</a></li>
+          <li><a class="nav-cta" href="#donate">Donate books</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero: a hardcover that opens as you scroll -->
+      <section class="hero" data-hero aria-labelledby="hero-title">
+        <div class="hero-stage">
+          <div class="book" data-book>
+            <div class="book-spread">
+              <!-- Right page: the title page, revealed when the cover opens -->
+              <div class="page page-right">
+                <div class="title-page">
+                  <h1 id="hero-title">Free books for kids, in the places they wait.</h1>
+                  <p class="lede">
+                    FRead puts bookshelves in hospital waiting rooms and community spaces across Massachusetts.
+                    Every book is free to take home and keep.
+                  </p>
+                  <p class="title-links">
+                    <a href="#map">Find a shelf</a>
+                    <a href="#donate">Donate books</a>
+                  </p>
+                  <dl class="tally" data-tally>
+                    <div class="tally-row">
+                      <dt>Books collected</dt>
+                      <dd data-reel="6300" data-format="number">6,300</dd>
+                    </div>
+                    <div class="tally-row">
+                      <dt>Books given to kids</dt>
+                      <dd data-reel="3200" data-format="number" data-suffix="+">3,200+</dd>
+                    </div>
+                    <div class="tally-row">
+                      <dt>Dollars raised</dt>
+                      <dd data-reel="7000" data-format="number" data-prefix="$">$7,000</dd>
+                    </div>
+                  </dl>
+                </div>
+                <div class="page-edges" aria-hidden="true"></div>
+              </div>
+
+              <!-- Front cover -->
+              <div class="cover" data-cover aria-hidden="true">
+                <div class="cover-front">
+                  <div class="cover-frame">
+                    <span class="cover-sticker"><img src="%BASE_URL%img/fread-logo.webp" alt="" width="420" height="439" /></span>
+                    <p class="cover-title">FRead</p>
+                    <p class="cover-sub">Free books for every kid who’s waiting</p>
+                  </div>
+                  <p class="cover-foot">A 501(c)(3) nonprofit</p>
+                </div>
+                <!-- Inside of the front cover, seen on the left once the book is open -->
+                <div class="cover-back">
+                  <div class="bookplate">
+                    <p class="bookplate-ex">Ex libris</p>
+                    <p class="bookplate-line">This book belongs to</p>
+                    <p class="bookplate-name">you</p>
+                    <p class="bookplate-note">Take it home and keep it. It’s free.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="scroll-hint" data-scroll-hint aria-hidden="true">Scroll to open</p>
+        </div>
+      </section>
+
+      <!-- What a shelf is -->
+      <section class="section shelves" id="shelves" aria-labelledby="shelves-title">
+        <div class="wrap shelves-grid">
+          <figure class="photo photo-tall">
+            <img src="%BASE_URL%img/shelf-signed.webp" srcset="%BASE_URL%img/shelf-signed-640.webp 640w, %BASE_URL%img/shelf-signed.webp 768w" sizes="(max-width: 700px) 92vw, 30vw" alt="A white FRead shelf of picture books under a Free Books sign with the FRead logo" width="768" height="1024" loading="lazy" />
+          </figure>
+          <div class="shelves-copy">
+            <h2 id="shelves-title">Free books, free of cost.</h2>
+            <p class="big">
+              FRead works with communities across Massachusetts to set up bookshelves filled with free books.
+              Anyone can take a book home and keep it, so kids can build a library of their own.
+            </p>
+            <p>
+              We put our shelves where kids already spend time waiting: doctor’s offices, hospital clinics,
+              food pantries, the Y. A child picks a book, and the family leaves with it, without spending a
+              single dollar or a single second. Everything on the shelf is free, thanks to donors and
+              communities throughout Massachusetts.
+            </p>
+            <ol class="steps">
+              <li>
+                <h3>You donate books</h3>
+                <p>Families, schools and publishers give new and gently used children’s books.</p>
+              </li>
+              <li>
+                <h3>We sort and stock</h3>
+                <p>Student volunteers check every book and keep each shelf full.</p>
+              </li>
+              <li>
+                <h3>A kid takes one home</h3>
+                <p>No sign-up, no due date. Any book with the FRead logo is theirs to keep, up to three at a time.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+        <div class="wrap gallery" aria-label="Photos of FRead shelves">
+          <figure class="photo">
+            <img src="%BASE_URL%img/kids-clinic.webp" srcset="%BASE_URL%img/kids-clinic-640.webp 640w, %BASE_URL%img/kids-clinic.webp 1024w" sizes="(max-width: 700px) 92vw, 45vw" alt="A boy and a girl in a clinic exam room, each hugging a new book" width="1024" height="768" loading="lazy" />
+            <figcaption>Two new readers at a hospital clinic</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="%BASE_URL%img/girl-reading.webp" srcset="%BASE_URL%img/girl-reading-640.webp 640w, %BASE_URL%img/girl-reading.webp 1024w" sizes="(max-width: 700px) 92vw, 45vw" alt="A little girl leaning in to look at a picture book in front of a FRead shelf" width="1024" height="768" loading="lazy" />
+            <figcaption>Picking from the shelf</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="%BASE_URL%img/team-mee.webp" srcset="%BASE_URL%img/team-mee-640.webp 640w, %BASE_URL%img/team-mee.webp 1024w" sizes="(max-width: 700px) 92vw, 45vw" alt="Six FRead student volunteers holding books and a Free Books sign at Massachusetts Eye and Ear" width="1024" height="768" loading="lazy" />
+            <figcaption>FRead volunteers at Mass Eye and Ear</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="%BASE_URL%img/shelf-3.webp" srcset="%BASE_URL%img/shelf-3-640.webp 640w, %BASE_URL%img/shelf-3.webp 936w" sizes="(max-width: 700px) 92vw, 45vw" alt="Two young children choosing books from a FRead shelf while a volunteer helps" width="936" height="794" loading="lazy" />
+            <figcaption>Restocking day</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="%BASE_URL%img/shelf-1.webp" srcset="%BASE_URL%img/shelf-1-640.webp 640w, %BASE_URL%img/shelf-1.webp 936w" sizes="(max-width: 700px) 92vw, 45vw" alt="Two FRead volunteers stocking a wooden shelf under a sign that reads Free Books" width="936" height="1104" loading="lazy" style="object-position: 50% 30%" />
+            <figcaption>Setting up a new shelf</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="%BASE_URL%img/shelf-2.webp" srcset="%BASE_URL%img/shelf-2-640.webp 640w, %BASE_URL%img/shelf-2.webp 936w" sizes="(max-width: 700px) 92vw, 45vw" alt="Volunteers filling a white bookshelf with picture books by a window" width="936" height="794" loading="lazy" />
+            <figcaption>Filling the shelves</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Mission -->
+      <section class="section mission" id="mission" aria-labelledby="mission-title">
+        <div class="wrap">
+          <h2 id="mission-title" class="vision">Our vision is a world where every child has the opportunity to flourish.</h2>
+          <div class="mission-cols">
+            <div class="mission-copy">
+              <p class="big">
+                Reading is one of the most important skills a child can have. It’s a fun pastime that sparks
+                creativity and imagination, and it’s tied to success in school. Kids who start reading young
+                are more likely to succeed later in life, because reading helps them understand what they learn
+                in class, grow their vocabulary, write better and think critically.
+              </p>
+              <p>
+                But many kids don’t have books to read. In the United States, 2.5 million children are
+                enrolled in school districts with no libraries. Another 13 million attend districts where
+                circulation of children’s materials is under 10 per student, including 3.4 million students
+                in poverty and 6.6 million students of color.
+              </p>
+              <p>
+                Whether their community doesn’t have the resources or their parents don’t have time to take
+                them to a library, many kids rely on the books they already have at home. For kids without many
+                books at home, that holds them back.
+              </p>
+              <p>
+                That gap follows income and race. Families earning over $100,000 have nearly twice as many
+                children’s books as families earning under $35,000, and Hispanic and Black children have
+                fewer books at home on average. So we bring the books to where families already are: the
+                waiting rooms of doctor’s and dentist’s offices, clinics and community spaces.
+              </p>
+            </div>
+            <div class="charts">
+              <figure class="chart">
+                <figcaption>
+                  <h3>Kids reading at a proficient level</h3>
+                  <p>By number of books at home, from national NAEP reading results.</p>
+                </figcaption>
+                <div class="bar-row">
+                  <span class="bar-label">Fewer than 10 books</span>
+                  <div class="bar" style="--v: 15"><span>15%</span></div>
+                </div>
+                <div class="bar-row">
+                  <span class="bar-label">100 or more books</span>
+                  <div class="bar bar-strong" style="--v: 50"><span>Over 50%</span></div>
+                </div>
+              </figure>
+              <figure class="chart">
+                <figcaption>
+                  <h3>Children’s books at home</h3>
+                  <p>Average count by family income. Each spine is five books.</p>
+                </figcaption>
+                <div class="spine-row">
+                  <span class="bar-label">Under $35,000 a year</span>
+                  <div class="spines" data-spines="73" role="img" aria-label="73 books"></div>
+                  <span class="spine-count">73</span>
+                </div>
+                <div class="spine-row">
+                  <span class="bar-label">Over $100,000 a year</span>
+                  <div class="spines" data-spines="125" role="img" aria-label="125 books"></div>
+                  <span class="spine-count">125</span>
+                </div>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Map -->
+      <section class="section where" id="map" aria-labelledby="map-title">
+        <div class="wrap where-head">
+          <h2 id="map-title">Find a FRead shelf</h2>
+          <p>Seven shelves so far, from Boston to Milford. Each one is open to any kid who walks by.</p>
+        </div>
+        <div class="wrap where-grid">
+          <div class="map-frame">
+            <div class="map" id="fread-map" role="region" aria-label="Map of FRead shelf locations"></div>
+          </div>
+          <ol class="place-list" data-place-list></ol>
+        </div>
+      </section>
+
+      <!-- Chapters -->
+      <section class="section chapters" id="chapters" aria-labelledby="chapters-title">
+        <div class="wrap">
+          <h2 id="chapters-title">Run by students, school by school</h2>
+          <p class="section-intro">
+            FRead is run by high school students. Each chapter holds its own book drives, raises money and
+            keeps nearby shelves stocked.
+          </p>
+          <div class="chapter-grid" data-chapters></div>
+          <aside class="start-chapter">
+            <h3>Want FRead at your school?</h3>
+            <p>We’ll help you start a chapter, run your first book drive and place your first shelf.</p>
+            <a class="button button-ghost" data-mailto="Starting a FRead chapter">Email us about a chapter</a>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Leaders -->
+      <section class="section leaders" id="leaders" aria-labelledby="leaders-title">
+        <div class="wrap">
+          <h2 id="leaders-title">Our leaders</h2>
+          <div class="leader-group">
+            <h3>Newton South High School</h3>
+            <ul class="leader-grid" data-leaders="newton-south"></ul>
+          </div>
+          <div class="leader-group">
+            <h3>Needham High School</h3>
+            <ul class="leader-grid" data-leaders="needham"></ul>
+          </div>
+          <div class="leader-group officers">
+            <h3>Officers and directors of FRead Inc.</h3>
+            <p class="officers-note">
+              FRead Inc. is a Massachusetts nonprofit corporation, tax-exempt under section 501(c)(3).
+              These are its officers and directors of record.
+            </p>
+            <dl class="officer-list" data-officers></dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Partners -->
+      <section class="section partners" id="partners" data-nav-label="Partners" aria-labelledby="partners-title">
+        <div class="wrap">
+          <h2 id="partners-title">Partners and publishers</h2>
+          <p class="section-intro">The organizations that host our shelves and the publishers who send us books.</p>
+          <ul class="partner-row" data-partners></ul>
+          <ul class="publisher-row" data-publishers></ul>
+        </div>
+      </section>
+
+      <!-- Donate -->
+      <section class="section donate" id="donate" aria-labelledby="donate-title">
+        <div class="wrap donate-grid">
+          <div class="donate-copy">
+            <h2 id="donate-title">Give a book a second reader.</h2>
+            <p class="big">
+              Fill out the form with your info and one of our members will get in touch to collect your books.
+            </p>
+            <p>
+              We take new and gently used books for kids of all ages, from board books to young adult novels.
+            </p>
+            <div class="money">
+              <h3>Prefer to give money?</h3>
+              <p>
+                FRead Inc is a 501(c)(3) nonprofit, so your donation is tax-deductible. So far, supporters
+                have given $7,000 toward books and shelves.
+              </p>
+              <a class="button" data-mailto="Donating to FRead">Email us to donate</a>
+            </div>
+          </div>
+          <div class="form-frame">
+            <iframe
+              title="FRead book donation form"
+              data-src-form
+              loading="lazy"
+              width="640"
+              height="900"
+            >Loading the form…</iframe>
+            <p class="form-fallback">
+              Form not loading? <a data-form-link target="_blank" rel="noopener">Open it in a new tab</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand brand-footer" href="%BASE_URL%">
+            <img src="%BASE_URL%img/fread-mark.png" alt="" width="40" height="40" />
+            <span>FRead</span>
+          </a>
+          <p>Free books for kids, in the places they wait.</p>
+        </div>
+        <div>
+          <h2 class="footer-h">Contact</h2>
+          <p><a data-mailto>staff@freadinc.org</a></p>
+        </div>
+        <div>
+          <h2 class="footer-h">Chapters</h2>
+          <p><a href="#chapters">Newton South High School</a><br /><a href="%BASE_URL%needham/">Needham High School</a></p>
+        </div>
+        <p class="legal">
+          FRead Inc is a tax-exempt 501(c)(3) nonprofit corporation. Donations are tax-deductible to the extent
+          allowed by law. © <span data-year>2026</span> FRead Inc.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
